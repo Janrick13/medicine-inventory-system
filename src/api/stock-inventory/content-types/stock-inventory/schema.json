@@ -1,0 +1,35 @@
+{
+  "kind": "collectionType",
+  "collectionName": "stock_inventories",
+  "info": {
+    "singularName": "stock-inventory",
+    "pluralName": "stock-inventories",
+    "displayName": "Stock_Inventory"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "BatchNumber": {
+      "type": "integer"
+    },
+    "QuantityOnHand": {
+      "type": "integer"
+    },
+    "ExpiryDate": {
+      "type": "date"
+    },
+    "StorageLocation": {
+      "type": "string"
+    },
+    "LastRestockDate": {
+      "type": "datetime"
+    },
+    "medicine": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::medicine.medicine"
+    }
+  }
+}
